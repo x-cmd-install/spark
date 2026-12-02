@@ -2,36 +2,36 @@ about:
   description: "Apache Spark - A unified analytics engine for large-scale data processing"
   license: Apache-2.0
   homepage: https://spark.apache.org/
-  head: 634f2ef
+  head: 36c8cfd
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-01T19:17:23Z
+  collectedAt: 2026-12-02T22:23:15Z
 timeline:
   created: 2014-02-25
-  lastCommit: 2026-12-01
+  lastCommit: 2026-12-02
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 44696
-  watcher: 2010
+  star: 44711
+  watcher: 2011
   fork: 29547
   release: 0
-  contributor: 2462
-  pullRequest: 60787
-  issue: 136
+  contributor: 2464
+  pullRequest: 60841
+  issue: 138
 language:
-  Scala: 91289361
-  Python: 19456435
-  Java: 7850968
+  Scala: 91690099
+  Python: 19540059
+  Java: 7853337
   Jupyter Notebook: 4577604
   HiveQL: 1968675
   Rust: 363287
   PLpgSQL: 336938
   JavaScript: 322442
-  Shell: 295878
+  Shell: 294555
   ANTLR: 126233
   C++: 90848
   C: 56981
@@ -44,91 +44,91 @@ language:
   q: 1919
   PowerShell: 1772
   Makefile: 1457
-totalBytes: 126895666
+totalBytes: 127381074
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
     mergedPR: 0
-    openPR: 416
+    openPR: 433
     closedIssue: 2
-    openIssue: 10
-    commit: 485
+    openIssue: 11
+    commit: 513
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 0
     mergedPR: 1
-    openPR: 601
+    openPR: 619
     closedIssue: 4
-    openIssue: 22
-    commit: 996
-  last90d:
-    since: 2026-09-02
-    release: 0
-    mergedPR: 1
-    openPR: 754
-    closedIssue: 6
     openIssue: 24
-    commit: 1422
+    commit: 1024
+  last90d:
+    since: 2026-09-03
+    release: 0
+    mergedPR: 1
+    openPR: 770
+    closedIssue: 6
+    openIssue: 25
+    commit: 1450
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 0
     mergedPR: 1
-    openPR: 881
+    openPR: 899
     closedIssue: 38
-    openIssue: 32
-    commit: 3044
+    openIssue: 34
+    commit: 3072
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 0
     mergedPR: 1
-    openPR: 900
+    openPR: 918
     closedIssue: 103
-    openIssue: 33
-    commit: 5125
+    openIssue: 35
+    commit: 5153
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 0
     mergedPR: 2
-    openPR: 903
+    openPR: 921
     closedIssue: 103
-    openIssue: 33
-    commit: 8438
+    openIssue: 35
+    commit: 8456
 total:
   release: 0
   mergedPR: 9
-  openPR: 906
+  openPR: 924
   closedIssue: 103
-  openIssue: 33
-  commit: 51422
+  openIssue: 35
+  commit: 51450
 ---
 path: /home/runner/.x-repo/github.com/apache/spark
-collectedAt: 2026-12-01T19:18:58Z
+collectedAt: 2026-12-02T22:24:41Z
 loc:
   Scala:
-    code: 1592726
-    comments: 419955
-    blanks: 239057
-    files: 6618
+    code: 1599253
+    comments: 421311
+    blanks: 239630
+    files: 6638
   Python:
-    code: 405071
-    comments: 42327
-    blanks: 59937
+    code: 407196
+    comments: 42459
+    blanks: 60049
     files: 1517
   Java:
-    code: 133232
-    comments: 57054
-    blanks: 25038
+    code: 133253
+    comments: 57073
+    blanks: 25041
     files: 1398
   Json:
-    code: 125677
+    code: 125702
     comments: 0
     blanks: 3
     files: 863
   Sql:
-    code: 54599
-    comments: 18635
-    blanks: 10848
+    code: 54623
+    comments: 18639
+    blanks: 10852
     files: 593
   Q:
     code: 41456
@@ -136,12 +136,12 @@ loc:
     blanks: 11470
     files: 1561
   Xml:
-    code: 20621
-    comments: 1870
+    code: 20626
+    comments: 1866
     blanks: 511
     files: 129
   ReStructuredText:
-    code: 10155
+    code: 10156
     comments: 0
     blanks: 2938
     files: 86
@@ -176,10 +176,10 @@ loc:
     blanks: 145
     files: 1
   Bash:
-    code: 1483
-    comments: 982
-    blanks: 414
-    files: 42
+    code: 1475
+    comments: 963
+    blanks: 409
+    files: 41
   Yaml:
     code: 1162
     comments: 674
@@ -272,19 +272,19 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 59272
-    blanks: 14659
-    files: 340
+    comments: 59451
+    blanks: 14672
+    files: 341
   Text:
     code: 0
     comments: 169640
     blanks: 27157
     files: 1214
 total:
-  code: 2430394
-  comments: 786044
-  blanks: 399246
-  files: 14659
+  code: 2439114
+  comments: 787711
+  blanks: 399946
+  files: 14679
 ---
 date: "2026-11-30"
 repo:
