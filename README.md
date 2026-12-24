@@ -14,15 +14,15 @@ x install spark
 
 ## Code insight
 
-Total: **2,552,576** lines of code across **11220** files in the top 5 languages.
+Total: **2,558,347** lines of code across **11235** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Scala | 1,706,284 | 443,590 | 248,750 | 6801 |
+| Scala | 1,711,873 | 444,105 | 249,221 | 6811 |
 | Python | 418,049 | 43,476 | 61,623 | 1535 |
-| Java | 136,687 | 58,274 | 25,537 | 1415 |
-| Json | 126,136 | 0 | 3 | 863 |
-| Sql | 55,918 | 18,886 | 11,109 | 606 |
+| Java | 136,737 | 58,288 | 25,545 | 1415 |
+| Json | 126,166 | 0 | 3 | 863 |
+| Sql | 56,020 | 18,891 | 11,133 | 611 |
 
 ## OpenSSF Scorecard
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 44,863 · **Forks**: 29,587 · **Open issues**: 148 · **Contributors**: 2,482
+- **Stars**: 44,846 · **Forks**: 29,580 · **Open issues**: 149 · **Contributors**: 2,483
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 9 · **Open PRs**: 980 · **Closed issues**: 109 · **Open issues**: 39 · **Commits**: 51854
+- **Releases**: 0 · **Merged PRs**: 9 · **Open PRs**: 987 · **Closed issues**: 109 · **Open issues**: 40 · **Commits**: 51875
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 412 | 1 | 11 | 475 |
-| last60d | 2026-10-24 | 0 | 0 | 626 | 2 | 26 | 1120 |
-| 90d | 2026-09-24 | 0 | 1 | 786 | 5 | 32 | 1523 |
-| last180d | 2026-06-26 | 0 | 1 | 958 | 36 | 37 | 3115 |
-| 360d | 2025-12-28 | 0 | 1 | 972 | 109 | 39 | 5409 |
-| last720d | 2025-01-02 | 0 | 2 | 976 | 109 | 39 | 8720 |
+| 30d | 2026-11-24 | 0 | 0 | 415 | 0 | 12 | 496 |
+| last60d | 2026-10-25 | 0 | 0 | 631 | 2 | 26 | 1141 |
+| 90d | 2026-09-25 | 0 | 1 | 790 | 4 | 33 | 1544 |
+| last180d | 2026-06-27 | 0 | 1 | 965 | 36 | 37 | 3136 |
+| 360d | 2025-12-29 | 0 | 1 | 979 | 109 | 40 | 5430 |
+| last720d | 2025-01-03 | 0 | 2 | 983 | 109 | 40 | 8735 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for spark lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:16:34Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:15:33Z._
