@@ -2,36 +2,36 @@ about:
   description: "Apache Spark - A unified analytics engine for large-scale data processing"
   license: Apache-2.0
   homepage: https://spark.apache.org/
-  head: 31f8d35
+  head: 13759db
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:48:08Z
+  collectedAt: 2027-01-02T07:23:31Z
 timeline:
   created: 2014-02-25
-  lastCommit: 2027-01-01
+  lastCommit: 2027-01-02
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 44880
+  star: 44886
   watcher: 2026
-  fork: 29595
+  fork: 29597
   release: 0
   contributor: 2489
-  pullRequest: 61788
+  pullRequest: 61812
   issue: 151
 language:
-  Scala: 101823008
-  Python: 20310714
-  Java: 8174390
+  Scala: 102021580
+  Python: 20313647
+  Java: 8174594
   Jupyter Notebook: 4577604
   HiveQL: 1968675
   JavaScript: 378338
   Rust: 363287
   PLpgSQL: 336938
-  Shell: 302407
+  Shell: 302623
   ANTLR: 133781
   C++: 90848
   C: 56981
@@ -45,79 +45,79 @@ language:
   PowerShell: 1772
   Makefile: 1457
   Compact: 1114
-totalBytes: 138679660
+totalBytes: 138881585
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
-    openPR: 391
+    openPR: 388
     closedIssue: 1
-    openIssue: 10
-    commit: 561
+    openIssue: 9
+    commit: 570
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
-    openPR: 665
+    openPR: 671
     closedIssue: 3
     openIssue: 21
-    commit: 1178
+    commit: 1187
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 1
-    openPR: 824
+    openPR: 831
     closedIssue: 5
     openIssue: 34
-    commit: 1635
+    commit: 1644
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 1
-    openPR: 1014
+    openPR: 1017
     closedIssue: 31
     openIssue: 38
-    commit: 3166
+    commit: 3175
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 1
-    openPR: 1034
-    closedIssue: 111
-    openIssue: 40
-    commit: 5548
-  last720d:
-    since: 2025-01-11
-    release: 0
-    mergedPR: 2
     openPR: 1038
     closedIssue: 111
     openIssue: 40
-    commit: 8809
+    commit: 5557
+  last720d:
+    since: 2025-01-12
+    release: 0
+    mergedPR: 2
+    openPR: 1042
+    closedIssue: 111
+    openIssue: 40
+    commit: 8817
 total:
   release: 0
   mergedPR: 9
-  openPR: 1042
+  openPR: 1046
   closedIssue: 111
   openIssue: 40
-  commit: 52040
+  commit: 52049
 ---
 path: /home/runner/.x-repo/github.com/apache/spark
-collectedAt: 2027-01-01T07:49:30Z
+collectedAt: 2027-01-02T07:24:45Z
 loc:
   Scala:
-    code: 1764003
-    comments: 453068
-    blanks: 253370
-    files: 6873
+    code: 1767388
+    comments: 453609
+    blanks: 253630
+    files: 6883
   Python:
-    code: 421169
-    comments: 43620
-    blanks: 62050
+    code: 421211
+    comments: 43630
+    blanks: 62056
     files: 1538
   Java:
-    code: 137282
+    code: 137286
     comments: 58563
     blanks: 25629
     files: 1419
@@ -127,10 +127,10 @@ loc:
     blanks: 3
     files: 863
   Sql:
-    code: 57867
-    comments: 19255
-    blanks: 11452
-    files: 635
+    code: 57900
+    comments: 19259
+    blanks: 11462
+    files: 636
   Q:
     code: 41456
     comments: 0
@@ -162,8 +162,8 @@ loc:
     blanks: 1384
     files: 28
   Sh:
-    code: 3560
-    comments: 1362
+    code: 3562
+    comments: 1365
     blanks: 632
     files: 53
   Css:
@@ -273,7 +273,7 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 60719
+    comments: 60720
     blanks: 14876
     files: 344
   Text:
@@ -282,10 +282,10 @@ loc:
     blanks: 27196
     files: 1220
 total:
-  code: 2628508
-  comments: 824371
-  blanks: 417385
-  files: 15012
+  code: 2631974
+  comments: 824930
+  blanks: 417661
+  files: 15023
 ---
 date: "2026-12-28"
 repo:
